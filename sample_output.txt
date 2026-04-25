@@ -1,0 +1,48 @@
+============================================================
+   HIDDEN IP CAMERA DETECTOR
+   Using Kali Linux + Nmap
+============================================================
+[+] Nmap found: Nmap version 7.94
+[*] Auto-detecting local network...
+[+] Detected network: 192.168.1.0/24
+[*] Running scan: nmap -p 80,443,554,8080,8554,37777 192.168.1.0/24
+[*] Scan started at: 2025-04-25 10:30:00
+[*] This may take a few minutes...
+
+============================================================
+   SCAN RESULTS — POTENTIAL IP CAMERAS DETECTED
+============================================================
+
+⚠️  LIKELY CAMERA
+  IP Address : 192.168.1.108
+  MAC Address: 4C:11:BF:XX:XX:XX (Hikvision)
+  Open Ports : 80, 554, 8080
+  Services   :
+    - 80/tcp  - http Hikvision IP Camera HTTPd
+    - 554/tcp - rtsp
+    - 8080/tcp - http-proxy
+  Indicators :
+    ✓ RTSP port (554/8554) open — common for IP camera streams
+    ✓ Known camera vendor detected: hikvision
+------------------------------------------------------------
+
+⚠️  LIKELY CAMERA
+  IP Address : 192.168.1.115
+  MAC Address: 8C:E7:48:XX:XX:XX (Dahua)
+  Open Ports : 554, 37777
+  Services   :
+    - 554/tcp   - rtsp Dahua NVR rtspd
+    - 37777/tcp - unknown
+  Indicators :
+    ✓ RTSP port (554/8554) open — common for IP camera streams
+    ✓ Known camera vendor detected: dahua
+------------------------------------------------------------
+
+   DEVICE
+  IP Address : 192.168.1.101
+  Open Ports : 80
+  Services   :
+    - 80/tcp - http nginx
+------------------------------------------------------------
+
+[*] Scan Complete. 3 device(s) found. 2 likely IP camera(s) detected.

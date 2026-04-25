@@ -1,0 +1,8 @@
+# No external Python packages required.
+# This tool uses only Python standard library modules.
+# Nmap must be installed separately on your system.
+#
+# Install Nmap:
+#   sudo apt install nmap        (Debian / Kali / Ubuntu)
+#   brew install nmap            (macOS)
+#   choco install nmap           (Windows)
